@@ -1,0 +1,77 @@
+[
+  {
+    "id": "CN110981803B",
+    "version": "3209114-37-completed-2701d3efcdb8",
+    "filename": "CN110981803B.pdf",
+    "pageCount": 45,
+    "runId": "31cb54fc-dcb5-405c-9688-3fae09e6a0b7",
+    "revision": 37,
+    "cover": "af266647805664cabb75484f640fb704b925ae9409d102d291866b6692003cb3.jpg",
+    "counts": {
+      "formula": 14,
+      "compound": 226,
+      "method": 54,
+      "assay": 426,
+      "open": 0,
+      "done": 3,
+      "pending": 2,
+      "unknown": 1,
+      "linked": 426,
+      "links": 426
+    },
+    "downloads": [
+      "results.json",
+      "activities.csv"
+    ]
+  },
+  {
+    "id": "US10461258B2",
+    "version": "3209114-32-completed-220f1ad505e0",
+    "filename": "US10461258B2.pdf",
+    "pageCount": 36,
+    "runId": "f1b54d75-f4e9-4048-9e33-dc8715f93b9e",
+    "revision": 32,
+    "cover": "bc2ccf02bc80ff724f415fb31e7c044aae38967efd681422f899d7aff8892cd2.jpg",
+    "counts": {
+      "formula": 13,
+      "compound": 168,
+      "method": 16,
+      "assay": 56,
+      "open": 0,
+      "done": 1,
+      "pending": 0,
+      "unknown": 1,
+      "linked": 56,
+      "links": 56
+    },
+    "downloads": [
+      "results.json",
+      "activities.csv"
+    ]
+  },
+  {
+    "id": "CN114008037B",
+    "version": "3d18216-88-completed-f688d33685ee",
+    "filename": "CN114008037B.pdf",
+    "pageCount": 136,
+    "runId": "faaa92fb-57a8-4f71-8d81-f0516bd3460b",
+    "revision": 88,
+    "cover": "38f75d084c93cd79965b6288962436dbdafdc141a46ccc26ad5149d09b0c2bcb.jpg",
+    "counts": {
+      "formula": 81,
+      "compound": 1180,
+      "method": 130,
+      "assay": 481,
+      "open": 49,
+      "done": 1,
+      "pending": 0,
+      "unknown": 36,
+      "linked": 395,
+      "links": 395
+    },
+    "downloads": [
+      "results.json",
+      "activities.csv"
+    ]
+  }
+]
